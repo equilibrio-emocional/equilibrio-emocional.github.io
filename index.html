@@ -4,7 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="theme-color" content="#5d5dff">
-    <title>Equilibrio Emocional</title>
+    
+    <!-- SEO Meta Tags -->
+    <title>Equilibrio Emocional - Juego de Salud Mental Interactivo</title>
+    <meta name="description" content="Juego interactivo para manejar estrés y emociones. Toma decisiones que afectan tu salud mental y aprende a mantener el equilibrio emocional en situaciones cotidianas">
+    <meta name="keywords" content="salud mental, juego emocional, equilibrio emocional, manejo de estrés, bienestar psicológico, toma de decisiones, juego interactivo">
+    <meta name="author" content="Dilan Enríquez">
+    <link rel="canonical" href="https://equilibrio-emocional.github.io">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://equilibrio-emocional.github.io">
+    <meta property="og:title" content="Equilibrio Emocional - Juego de Salud Mental">
+    <meta property="og:description" content="Aprende a manejar tus emociones con este juego interactivo gratuito. Toma decisiones clave para mejorar tu bienestar mental">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:url" content="https://equilibrio-emocional.github.io">
+    <meta property="twitter:title" content="Equilibrio Emocional - Juego Interactivo">
+    <meta property="twitter:description" content="Desafío mental donde tus decisiones afectan tu bienestar emocional. ¡Juega gratis ahora!">
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -189,21 +208,23 @@
     </style>
 </head>
 <body>
-    <div id="start-container" class="fade-in">
-        <div class="emoji">🧠</div>
-        <h1>Equilibrio Emocional</h1>
-        <p>En este juego enfrentarás situaciones cotidianas que afectan tu salud mental. Tus decisiones influirán en tu nivel de estrés y calma.</p>
-        <p>Elige sabiamente para mantener el equilibrio emocional y alcanzar una mayor puntuación.</p>
-        
-        <button class="start-btn" onclick="window.location.href='game.html'">Comenzar</button>
-        
-        <div class="credits">
-            <p>Juego creado por Dilan Enríquez</p>
-            <a href="https://www.instagram.com/linux_d.e?igsh=MTVkdDhkbWFrNzBuZw==" target="_blank" class="creator-link">
-                <i class="fab fa-instagram"></i> Seguir al creador
-            </a>
+    <main role="main">
+        <div id="start-container" class="fade-in">
+            <div class="emoji">🧠</div>
+            <h1>Equilibrio Emocional</h1>
+            <p>En este juego enfrentarás situaciones cotidianas que afectan tu salud mental. Tus decisiones influirán en tu nivel de estrés y calma.</p>
+            <p>Elige sabiamente para mantener el equilibrio emocional y alcanzar una mayor puntuación.</p>
+            
+            <button class="start-btn" aria-label="Comenzar juego de equilibrio emocional" onclick="window.location.href='game.html'">Comenzar</button>
+            
+            <div class="credits">
+                <p>Juego creado por Dilan Enríquez</p>
+                <a href="https://www.instagram.com/linux_d.e?igsh=MTVkdDhkbWFrNzBuZw==" target="_blank" class="creator-link" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i> Seguir al creador
+                </a>
+            </div>
         </div>
-    </div>
+    </main>
 
     <script>
         // Pequeña animación de entrada
