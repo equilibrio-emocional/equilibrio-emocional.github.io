@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#5d5dff">
+    <title>Equilibrio Emocional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        :root {
+            --primary: #5d5dff;
+            --primary-dark: #4a4ae6;
+            --primary-light: #8a8aff;
+            --bg: #f5f7fa;
+            --card: #ffffff;
+            --text: #333333;
+            --text-light: #666666;
+            --border: #e0e0e0;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --radius: 20px;
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, var(--bg) 0%, #2c3e50 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        #start-container {
+            width: 100%;
+            max-width: 500px;
+            background-color: var(--card);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid var(--border);
+        }
+
+        h1 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: clamp(22px, 5vw, 30px);
+            font-weight: 800;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: clamp(14px, 3vw, 16px);
+            font-weight: 500;
+        }
+
+        .start-btn {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 14px 35px;
+            font-size: 16px;
+            margin-top: 25px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 700;
+            box-shadow: 0 6px 15px rgba(93, 93, 255, 0.4);
+            position: relative;
+            overflow: hidden;
+            display: block;
+            width: 100%;
+        }
+
+        .start-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 20px;
+            height: 200%;
+            background: rgba(255,255,255,0.3);
+            transform: rotate(25deg);
+            transition: all 0.6s;
+        }
+
+        .start-btn:hover::after {
+            left: 120%;
+        }
+
+        .start-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(93, 93, 255, 0.5);
+        }
+
+        .start-btn:active {
+            transform: translateY(1px);
+        }
+
+        .emoji {
+            font-size: 60px;
+            margin-bottom: 15px;
+            transition: transform 0.5s ease;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .credits {
+            margin-top: 20px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        .creator-link {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: #f0f4f8;
+            border-radius: 50px;
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .creator-link:hover {
+            background-color: #e2e8f0;
+            transform: translateY(-2px);
+        }
+
+        .creator-link i {
+            margin-right: 8px;
+            color: #E1306C;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+            100% { transform: translateY(0px); }
+        }
+
+        @media (max-width: 480px) {
+            #start-container {
+                padding: 20px;
+            }
+            
+            .emoji {
+                font-size: 50px;
+            }
+            
+            .start-btn {
+                padding: 12px 30px;
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            #start-container {
+                padding: 15px;
+            }
+            
+            .emoji {
+                font-size: 45px;
+            }
+            
+            .start-btn {
+                padding: 10px 25px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="start-container" class="fade-in">
+        <div class="emoji">🧠</div>
+        <h1>Equilibrio Emocional</h1>
+        <p>En este juego enfrentarás situaciones cotidianas que afectan tu salud mental. Tus decisiones influirán en tu nivel de estrés y calma.</p>
+        <p>Elige sabiamente para mantener el equilibrio emocional y alcanzar una mayor puntuación.</p>
+        
+        <button class="start-btn" onclick="window.location.href='game.html'">Comenzar</button>
+        
+        <div class="credits">
+            <p>Juego creado por Dilan Enríquez</p>
+            <a href="https://www.instagram.com/linux_d.e?igsh=MTVkdDhkbWFrNzBuZw==" target="_blank" class="creator-link">
+                <i class="fab fa-instagram"></i> Seguir al creador
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Pequeña animación de entrada
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('start-container');
+            container.style.opacity = 0;
+            setTimeout(() => {
+                container.style.opacity = 1;
+            }, 100);
+        });
+    </script>
+</body>
+</html>
